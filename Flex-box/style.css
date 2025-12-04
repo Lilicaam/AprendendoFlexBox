@@ -1,0 +1,32 @@
+.container-1{
+	background-color: #9b59b6;
+	width: 100vw; /*viewport width, largura que funciona como porcentagem. Proporcional a tela do usuário*/
+	height: 60vh; /*viewport height, altura que funciona como uma porcentagem*/
+	padding: 10px; 
+}
+.filha-c1{
+	background-color: #e67e22;
+	width: 20vw;
+	height: 20vh;
+	border: solid black 1px; 
+	color: white;
+	text-align: center;
+}
+.container-1{
+	display: flex;
+	flex-direction: row;
+	/* testar cada linha abaixo por vez
+	flex-direction: column-reverse                                                                                                                                                                                                         
+	flex-direction: row;
+	flex-direction: row-reverse;*/
+	/*justify-content: space-around;*/
+	/*align-items: center;*/
+	/*flex-wrap: wrap-reverse;*/
+	/*align-content: center;*/
+}
+#fc1, #fc3, #fc4{
+	flex:1;
+}
+#fc2{
+	flex:2;
+}
